@@ -9,7 +9,7 @@ This page will instruct you on how to export files from source supported by this
 4. Select the `Generate Export` button and their system will begin creating the export. This should be available in several seconds if you refresh your page, however you will also get a notification when it is complete.
 5. On the most recent export, click the `Download` link.
 
-## The Internet Game Database (`idgb`) <img src="https://www.igdb.com/packs/static/igdbLogo-bcd49db90003ee7cd4f4.svg" height="50">
+## The Internet Game Database (`igdb`) <img src="https://www.igdb.com/packs/static/igdbLogo-bcd49db90003ee7cd4f4.svg" height="50">
 
 idgb provides several a couple of ways to export your data:
 - Lists (CSV) - Two types of lists
