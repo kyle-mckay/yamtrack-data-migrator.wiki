@@ -1,3 +1,5 @@
+# Sources to Support
+
 The following YamTrack sources do **not** support online importing but can be exported in their own formats:
 
 | Source Name | Media Type(s) | Wiki Link |
@@ -9,6 +11,8 @@ The following YamTrack sources do **not** support online importing but can be ex
 | [openlibrary](https://openlibrary.org/) | `book` | `N/A` |
 | [comicvine](https://comicvine.gamespot.com/) | `comic` | `N/A` |
 | manual | | `N/A` |
+
+## Already Supported Sources
 
 The following sources currently support direct import via YamTrack UI: 
 - [myanimelist](https://myanimelist.net/) - `manga`, `anime`
