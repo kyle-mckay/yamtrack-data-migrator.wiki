@@ -1,7 +1,7 @@
 The following YamTrack sources do **not** support online importing but can be exported in their own formats:
 
 | Source Name | Media Type(s) | Wiki Link |
-| --- | --- |
+| --- | --- | -- |
 | [hardcover](https://hardcover.app/) | `book`, `comic` | |
 | [tmdb](https://www.themoviedb.org/) | `tv`, `season`, `episode`, `movie` | `N/A` |
 | [mangaupdates](https://www.mangaupdates.com) | `manga` | `N/A` |
