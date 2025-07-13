@@ -20,3 +20,17 @@ igdb provides several a couple of ways to export your data:
 2. Click on the drop down arrow on the top-right of the page and select `My Lists`
 3. Select a list to export
 4. Click on the `Download CSV` button
+
+## Open Library (`openlibrary`) <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="50">
+
+
+
+
+
+Open Library has several export functions. The current one built into the default strategy is for your `Reading Log`.
+
+1. Navigate to [Open Library](https://openlibrary.org) and sign in to your account
+    - Or use this [direct link](https://openlibrary.org/account/import) and skip to step 4
+2. On the top right, expand the menu pane and select `My Books`
+3. On the left you have your different bookshelfs. Near the bottom, select `Import & Export Options`
+4. Find the `Export your Reading Log` section and click on the `Download (.csv format)` button beneath it.
