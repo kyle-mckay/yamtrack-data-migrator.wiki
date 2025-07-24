@@ -12,6 +12,7 @@ This page will instruct you on how to export files from source supported by this
 ## The Internet Game Database (`igdb`) <img src="https://www.igdb.com/packs/static/igdbLogo-bcd49db90003ee7cd4f4.svg" height="50">
 
 igdb provides several a couple of ways to export your data:
+
 - Lists (CSV) - Two types of lists
     1. Status Lists - When you mark a game as `Want`, `Playing`, or `Played` from either the games main page or another list, idbh maintains a list of games with this tag. Each 'auto list' exports the csv as the lowercase version of the status. 
     2. Custom Lists - User created lists. Lists download as the lowercase version of the list name. 
@@ -22,10 +23,6 @@ igdb provides several a couple of ways to export your data:
 4. Click on the `Download CSV` button
 
 ## Open Library (`openlibrary`) <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="50">
-
-
-
-
 
 Open Library has several export functions. The current one built into the default strategy is for your `Reading Log`.
 
